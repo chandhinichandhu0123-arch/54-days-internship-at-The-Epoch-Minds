@@ -1,0 +1,5 @@
+﻿My Learning Project
+
+I am learning Git through practical exercises with my internship team.
+I love programming.
+Git makes collaboration easier.
